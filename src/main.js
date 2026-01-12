@@ -4,8 +4,8 @@ listEl.forEach(links => {
     links.addEventListener('click', (e) => {
         e.preventDefault();
         listEl.forEach(tab => {
-            tab.classList.remove("text-blue");
+            tab.classList.remove("text");
         })
-    links.classList.add("text-black")
+    links.classList.add("text")
     })
 })
